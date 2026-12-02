@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VOID SPLIT — Make the best arcade game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #020a06; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #04160e; }
+  #help {
+    color: #e8f5ee; background: #020a06; font: 14px/1.5 sans-serif;
+    padding: 10px 14px; border-top: 2px solid rgba(242,193,78,0.55);
+  }
+  #help b { color: #f2c14e; }
+  #help span { color: #2fd98a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">
+    <b>VOID SPLIT</b> — fly the orbit, slingshot the rings, haul the shards.
+    <b>[S]</b> SPLIT 20 shards — one comet becomes two, double haul, both must survive.
+    <b>[J]</b> JOIN — bank the haul ×1.5.
+    <b>[B]</b> BURST 10 shards — shatter nearby rocks.
+    <b>[O]</b> ORBIT LOCK 5 shards — hold the ring 4s.
+    <b>[R]</b> instant restart. <span>Arrows steer. Losing a twin costs HALF the score.</span>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
